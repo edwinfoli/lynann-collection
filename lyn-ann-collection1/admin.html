@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Lyn_Ann Collection</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    
+    <style>
+        /* Additional admin styles */
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--dark-black);
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.2s;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+        }
+        
+        .checkbox-label {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+        }
+        
+        .checkbox-label input[type="checkbox"] {
+            width: auto;
+        }
+    </style>
+</head>
+<body class="admin-page">
+    <!-- Admin Header -->
+    <header class="admin-header">
+        <div class="container">
+            <div class="admin-brand">
+                <img src="images/logo.png" alt="Lyn_Ann Collection">
+                <h1>Admin Dashboard</h1>
+            </div>
+            <div class="admin-actions">
+                <a href="index.html" class="btn btn-secondary">View Website</a>
+                <button class="btn btn-logout">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Admin Content -->
+    <main class="admin-main">
+        <div class="container">
+            <!-- Quick Stats -->
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <h3>Total Products</h3>
+                    <span class="stat-number" id="totalProducts">0</span>
+                </div>
+                <div class="stat-card">
+                    <h3>Featured Products</h3>
+                    <span class="stat-number" id="featuredProducts">0</span>
+                </div>
+                <div class="stat-card">
+                    <h3>Categories</h3>
+                    <span class="stat-number" id="totalCategories">0</span>
+                </div>
+            </div>
+
+            <!-- Product Management -->
+            <section class="admin-section">
+                <div class="section-header">
+                    <h2>Product Management</h2>
+                    <button class="btn btn-primary" id="addProductBtn">Add New Product</button>
+                </div>
+                
+                <div class="products-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Image</th>
+                                <th>Name</th>
+                                <th>Category</th>
+                                <th>Price</th>
+                                <th>Featured</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="productsTableBody">
+                            <!-- Products will be loaded here -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Product Modal -->
+    <!-- Product Modal -->
+<div class="modal" id="productModal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3 id="modalTitle">Add New Product</h3>
+            <button class="modal-close">&times;</button>
+        </div>
+        <form id="productForm">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="productName">Product Name *</label>
+                    <input type="text" id="productName" required>
+                </div>
+                <div class="form-group">
+                    <label for="productPrice">Price (GHS) *</label>
+                    <input type="number" id="productPrice" required>
+                </div>
+                <div class="form-group">
+                    <label for="productCategory">Category *</label>
+                    <select id="productCategory" required>
+                        <option value="bracelet">Bracelets</option>
+                        <option value="hair">Hair Accessories</option>
+                        <option value="clothing">Clothing</option>
+                        <option value="jewelry">Jewelry</option>
+                        <option value="necklace">Necklaces</option>
+                        <option value="earrings">Earrings</option>
+                    </select>
+                </div>
+                <div class="form-group full-width">
+                    <label for="productDescription">Description *</label>
+                    <textarea id="productDescription" required></textarea>
+                </div>
+                <div class="form-group full-width">
+                    <label for="productImage">Product Image *</label>
+                    <input type="file" id="productImage" accept="image/*" required>
+                    <small style="color: #666; display: block; margin-top: 5px;">
+                        Upload product image (JPG, PNG, GIF, WebP - max 5MB)
+                    </small>
+                    <div id="imagePreview" style="margin-top: 10px; display: none;">
+                        <img id="previewImg" style="max-width: 200px; max-height: 200px; border-radius: 5px; border: 2px solid #e0e0e0;">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="productFeatured">
+                        Featured Product
+                    </label>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="btn btn-secondary modal-cancel">Cancel</button>
+                <button type="submit" class="btn btn-primary">Save Product</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+    <script src="js/php-backend.js"></script>
+    <script src="js/admin-php.js"></script>
+</body>
+</html>

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials | Lyn_Ann Collection</title>
+    <meta name="description" content="Read what our customers are saying about their Lyn_Ann Collection experience.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    
+    <style>
+        .testimonials-hero {
+            background: linear-gradient(135deg, var(--primary-gold), var(--secondary-blush));
+            padding: 4rem 0;
+            text-align: center;
+            color: var(--dark-black);
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .testimonial-card {
+            background: var(--pure-white);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .testimonial-card::before {
+            content: '"';
+            font-size: 4rem;
+            color: var(--primary-gold);
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            font-family: serif;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            margin: 0;
+            color: var(--dark-black);
+        }
+        
+        .author-info p {
+            margin: 0;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+        
+        .rating {
+            color: var(--primary-gold);
+            margin-top: 0.5rem;
+        }
+        
+        .customer-photos {
+            margin: 4rem 0;
+        }
+        
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .photo-item {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .photo-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .photo-item:hover img {
+            transform: scale(1.05);
+        }
+        
+        .cta-section {
+            background: var(--secondary-blush);
+            padding: 4rem 0;
+            text-align: center;
+            border-radius: 15px;
+            margin: 4rem 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Lyn_Ann Collection Logo">
+                <h1>Lyn_Ann Collection</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="catalogue.html">Catalogue</a></li>
+                    <li><a href="testimonials.html" class="active">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Testimonials Hero -->
+    <section class="testimonials-hero">
+        <div class="container">
+            <h1>What Our Customers Say</h1>
+            <p>Real stories from women who love their Lyn_Ann Collection pieces</p>
+        </div>
+    </section>
+
+    <!-- Testimonials Content -->
+    <section class="section">
+        <div class="container">
+            <!-- Testimonials Grid -->
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "The Grace Gold Bracelet is absolutely stunning! I receive compliments every time I wear it. 
+                        The quality is exceptional and it has become my go-to piece for both casual and formal occasions."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Sarah M.</h4>
+                            <p>Accra, Ghana</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "I've never felt more beautiful than when wearing my Lyn_Ann Collection gown. The attention to 
+                        detail and perfect fit made me feel like royalty at my best friend's wedding. Truly exceptional!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Jessica T.</h4>
+                            <p>Kumasi, Ghana</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "The hair accessories transformed my entire look! The quality is incredible and they're so 
+                        comfortable to wear all day. I've purchased multiple pieces and each one exceeds expectations."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Maya R.</h4>
+                            <p>Takoradi, Ghana</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "Annie's personal touch and attention to detail make shopping with Lyn_Ann Collection a luxury 
+                        experience. The pieces are timeless and I know I'll cherish them for years to come."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Chloe K.</h4>
+                            <p>Accra, Ghana</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "The silk scrunchies are not only beautiful but practical too! They don't leave creases in my hair 
+                        and feel so luxurious. I've gifted sets to all my friends and they love them just as much."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Olivia P.</h4>
+                            <p>Cape Coast, Ghana</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "From the packaging to the product quality, everything about Lyn_Ann Collection screams luxury. 
+                        The stackable bracelets are my favorite - so versatile and beautifully made."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Emma L.</h4>
+                            <p>Accra, Ghana</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Customer Photos Section -->
+            <div class="customer-photos">
+                <h2 class="section-title">Share Your Style</h2>
+                <p style="text-align: center; margin-bottom: 2rem;">
+                    Tag us on Instagram @Lyn_AnnCollection to be featured here!
+                </p>
+                <div class="photo-grid">
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                             alt="Customer wearing our jewelry">
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1485231183945-fffde7cb32f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                             alt="Customer in our dress">
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                             alt="Customer with hair accessories">
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                             alt="Happy customer">
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Section -->
+            <div class="cta-section">
+                <h2>Ready to Experience Lyn_Ann Collection?</h2>
+                <p>Join our community of confident, stylish women and discover pieces that make you feel exceptional.</p>
+                <a href="catalogue.html" class="btn btn-primary" style="margin-top: 1rem;">Shop the Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/logo.png" alt="Lyn_Ann Collection">
+                    <p>Be You, Feel Exceptional</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="catalogue.html">Catalogue</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="admin-login.html">Admin</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p>📱 +233 531944060</p>
+                    <p>📧 evelynanniekatnil@gmail.com</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+    <a href="https://instagram.com/yourusername" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384063.png" alt="Instagram" style="width: 24px; height: 24px;">
+    </a>
+    <a href="https://wa.me/233531944060" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384023.png" alt="WhatsApp" style="width: 24px; height: 24px;">
+    </a>
+    <a href="mailto:evelynanniekatnil@gmail.com">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" style="width: 24px; height: 24px;">
+    </a>
+</div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lyn_Ann Collection. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="js/php-backend.js"></script>
+    <script>
+        // Set current year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

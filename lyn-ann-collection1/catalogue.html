@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalogue | Lyn_Ann Collection</title>
+    <meta name="description" content="Browse our complete collection of luxury fashion accessories, jewelry, and clothing.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    
+    <style>
+        .catalogue-header {
+            text-align: center;
+            padding: 3rem 0;
+            background: linear-gradient(135deg, var(--secondary-blush), var(--pure-white));
+        }
+        
+        .catalogue-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .search-box {
+            flex: 1;
+            min-width: 300px;
+            position: relative;
+        }
+        
+        .search-box input {
+            width: 100%;
+            padding: 12px 45px 12px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 25px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+        
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+        }
+        
+        .category-filter {
+            padding: 12px 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 25px;
+            background: white;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        
+        .category-filter:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+        }
+        
+        .results-count {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+        
+        .no-products {
+            text-align: center;
+            padding: 3rem;
+            color: var(--text-light);
+        }
+        
+        .btn-buy {
+            background-color: #25D366;
+            color: white;
+            width: 100%;
+        }
+        
+        .btn-buy:hover {
+            background-color: #1EBE5D;
+            transform: translateY(-2px);
+        }
+        
+        @media (max-width: 768px) {
+            .catalogue-controls {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .search-box {
+                min-width: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Lyn_Ann Collection Logo">
+                <h1>Lyn_Ann Collection</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="catalogue.html" class="active">Catalogue</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="admin-login.html">Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Catalogue Header -->
+    <section class="catalogue-header">
+        <div class="container">
+            <h1>Our Collection</h1>
+            <p>Discover timeless pieces that celebrate your unique style</p>
+        </div>
+    </section>
+
+    <!-- Catalogue Content -->
+    <section class="section">
+        <div class="container">
+            <!-- Search and Filter Controls -->
+            <div class="catalogue-controls">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search products...">
+                </div>
+                <select id="categoryFilter" class="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="bracelet">Bracelets</option>
+                    <option value="hair">Hair Accessories</option>
+                    <option value="clothing">Clothing</option>
+                    <option value="jewelry">Jewelry</option>
+                </select>
+            </div>
+
+            <!-- Results Count -->
+            <div class="results-count">
+                Showing <span id="resultsCount">0</span> products
+            </div>
+
+            <!-- Products Grid -->
+            <div id="catalogueGrid" class="product-grid">
+                <!-- Products will load dynamically here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/logo.png" alt="Lyn_Ann Collection">
+                    <p>Be You, Feel Exceptional</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="catalogue.html">Catalogue</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p>📱 +233 531944060</p>
+                    <p>📧 evelynanniekatnil@gmail.com</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+    <a href="https://instagram.com/yourusername" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384063.png" alt="Instagram" style="width: 24px; height: 24px;">
+    </a>
+    <a href="https://wa.me/233531944060" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384023.png" alt="WhatsApp" style="width: 24px; height: 24px;">
+    </a>
+    <a href="mailto:evelynanniekatnil@gmail.com">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" style="width: 24px; height: 24px;">
+    </a>
+</div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lyn_Ann Collection. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/php-backend.js"></script>
+    <script>
+        // Set current year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Catalogue-specific functionality
+        let allProducts = [];
+
+        async function initializeCatalogue() {
+            console.log('🛍️ Initializing catalogue...');
+            
+            const searchInput = document.getElementById('searchInput');
+            const categoryFilter = document.getElementById('categoryFilter');
+            const resultsCount = document.getElementById('resultsCount');
+
+            // Load products first
+            try {
+                allProducts = await window.phpBackend.fetchProducts();
+                console.log('✅ Catalogue products loaded:', allProducts.length);
+                updateCatalogueDisplay();
+            } catch (error) {
+                console.error('❌ Error loading catalogue products:', error);
+            }
+
+            function updateCatalogueDisplay() {
+                const searchTerm = searchInput ? searchInput.value.toLowerCase() : '';
+                const category = categoryFilter ? categoryFilter.value : 'all';
+
+                let filteredProducts = allProducts;
+
+                // Apply search filter
+                if (searchTerm) {
+                    filteredProducts = allProducts.filter(product => 
+                        product.name.toLowerCase().includes(searchTerm) ||
+                        product.description.toLowerCase().includes(searchTerm) ||
+                        product.category.toLowerCase().includes(searchTerm)
+                    );
+                }
+
+                // Apply category filter
+                if (category !== 'all') {
+                    filteredProducts = filteredProducts.filter(product => 
+                        product.category === category
+                    );
+                }
+
+                // Update results count
+                if (resultsCount) {
+                    resultsCount.textContent = filteredProducts.length;
+                }
+
+                // Display products
+                if (typeof displayProducts === 'function') {
+                    displayProducts(filteredProducts, 'catalogueGrid');
+                } else {
+                    console.error('❌ displayProducts function not found');
+                }
+            }
+
+            // Event listeners with debouncing
+            let searchTimeout;
+            if (searchInput) {
+                searchInput.addEventListener('input', function() {
+                    clearTimeout(searchTimeout);
+                    searchTimeout = setTimeout(updateCatalogueDisplay, 300);
+                });
+            }
+
+            if (categoryFilter) {
+                categoryFilter.addEventListener('change', updateCatalogueDisplay);
+            }
+
+            // Initial display
+            updateCatalogueDisplay();
+        }
+
+        // Initialize catalogue when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('📄 Catalogue page loaded');
+            // Wait a bit for the backend to initialize
+            setTimeout(initializeCatalogue, 100);
+        });
+    </script>
+</body>
+</html>

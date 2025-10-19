@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Products | Lyn_Ann Collection</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container" style="padding: 2rem;">
+        <h1>Product Loading Test</h1>
+        <div id="testResults" style="margin: 2rem 0;">
+            <h3>Test Results:</h3>
+            <div id="results"></div>
+        </div>
+        <div id="testGrid" class="product-grid"></div>
+    </div>
+
+    <script src="js/php-backend.js"></script>
+    <script>
+        async function testProductLoading() {
+            const results = document.getElementById('results');
+            const backend = new PHPBackend();
+            
+            try {
+                results.innerHTML += '<p>🔍 Testing product connection...</p>';
+                
+                // Test featured products
+                const featured = await backend.fetchProducts(true);
+                results.innerHTML += `<p>✅ Featured products loaded: ${featured.length} items</p>`;
+                
+                // Test all products
+                const all = await backend.fetchProducts(false);
+                results.innerHTML += `<p>✅ All products loaded: ${all.length} items</p>`;
+                
+                // Display test products
+                if (typeof displayProducts === 'function') {
+                    displayProducts(featured, 'testGrid');
+                    results.innerHTML += `<p>✅ Product display function working</p>`;
+                } else {
+                    results.innerHTML += `<p>❌ Product display function missing</p>`;
+                }
+                
+                // Show product details
+                if (featured.length > 0) {
+                    results.innerHTML += `<p>📦 Sample product: ${featured[0].name} - ${featured[0].price}</p>`;
+                }
+                
+            } catch (error) {
+                results.innerHTML += `<p>❌ Error: ${error.message}</p>`;
+            }
+        }
+        
+        document.addEventListener('DOMContentLoaded', testProductLoading);
+    </script>
+</body>
+</html>
